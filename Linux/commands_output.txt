@@ -1,0 +1,36 @@
+========== CPU INFORMATION ==========
+CPU(s):                                  4
+Model name:                              Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz
+NUMA node0 CPU(s):                       0-3
+========== MEMORY INFORMATION ==========
+               total        used        free      shared  buff/cache   available
+Mem:           1.7Gi       404Mi       1.3Gi       4.1Mi       116Mi       1.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+               total        used        free      shared  buff/cache   available
+Mem:      1872289792   424030208  1400119296     4288512   122613760  1448259584
+Swap:     1073741824           0  1073741824
+========== STORAGE INFORMATION ==========
+NAME   SIZE TYPE ROTA MODEL
+sda  722.9M disk    1 Virtual Disk
+sdb   97.4M disk    1 Virtual Disk
+sdc      1G disk    1 Virtual Disk
+sdd      1T disk    1 Virtual Disk
+========== OPERATING SYSTEM ==========
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+========== KERNEL INFORMATION ==========
+Linux DESKTOP-18MA6CO 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+========== USER AND DIRECTORY ==========
+dell
+/home/dell/DeveloperPortfolio
