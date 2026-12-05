@@ -1,0 +1,23 @@
+================================
+       SYSTEM INFORMATION
+================================
+Date: Sat Dec  5 14:33:27 UTC 2026
+Username: dell
+Hostname: DESKTOP-18MA6CO
+
+------ CPU INFORMATION ------
+Model name:                              Intel(R) Core(TM) i3-10110U CPU @ 2.10GHz
+
+------ MEMORY INFORMATION ------
+               total        used        free      shared  buff/cache   available
+Mem:           1.7Gi       411Mi       1.3Gi       4.1Mi       133Mi       1.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+
+------ DISK INFORMATION ------
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+
+------ SYSTEM UPTIME ------
+up 1 hour, 23 minutes
+
+System report completed!
